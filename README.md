@@ -12,8 +12,10 @@ I design and build distributed systems and SaaS platforms, from architecture to 
 
 ## Own projects (private code, demo on request)
 
-- **AI-powered security engineering platform.** Static analyzer that maps findings to OWASP, ISO 27001, PCI DSS and LGPD, exposed to AI agents through an MCP server. Detection is measured in CI against blind labels, and the platform is used in security reviews of real services.
-- **Multi-tenant SaaS for connected devices.** API, two web dashboards and an offline-first device app, with tenant isolation, MFA, OpenTelemetry and 1,300+ automated tests.
+Case studies, written as design docs: **[yagooliveira59.github.io](https://yagooliveira59.github.io/)**
+
+- **[AI-powered security engineering platform](https://yagooliveira59.github.io/security-platform/).** Static analyzer that maps findings to OWASP, ISO 27001, PCI DSS and LGPD, exposed to AI agents through an MCP server. Security-control gap detection is measured in CI against blind labels, and the platform is used in security reviews of real services.
+- **[Multi-tenant SaaS for connected devices](https://yagooliveira59.github.io/device-platform/).** API, two web dashboards and an offline-first device app, with tenant isolation, audit logging, OpenTelemetry and 1,500+ automated tests.
 
 ## Public repositories
 
