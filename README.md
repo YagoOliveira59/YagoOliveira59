@@ -19,7 +19,7 @@ Both repositories are private. Each link below is a design doc: the problem, the
 
 | Study | Scope | Key metrics |
 | :--- | :--- | :--- |
-| [**Security engineering platform**](https://yagooliveira59.github.io/security-platform/) | Deterministic AppSec evidence engine: source code (AST), scanner output (SARIF), live probes and documents mapped to 95 controls across 14 frameworks. AI agents connect through MCP, behind a grounding guard that checks every cited ID. | **96–100%** gap detection · **92–100%** precision · **0** silent zeros in CI |
+| [**Security engineering platform**](https://yagooliveira59.github.io/security-platform/) | Deterministic AppSec evidence engine: source code (AST), scanner output (SARIF), live probes and documents mapped to 95 controls across 14 frameworks. AI agents connect through MCP, behind a grounding guard that checks every cited ID. | **96–100%** gap detection · **92–100%** precision · **0** silent zeros in CI · [benchmark data](https://github.com/YagoOliveira59/security-platform-benchmark) |
 | [**Multi-tenant SaaS for connected devices**](https://yagooliveira59.github.io/device-platform/) | Built solo: Express 5 API, two React dashboards and an offline-first device app. Time-partitioned PostgreSQL, deduplication by unique event ID and zero-traffic canary releases on Cloud Run. | **~8 days** offline, no event lost · **1,530** tests in CI · **0%** traffic before the smoke test |
 
 ---
@@ -34,6 +34,7 @@ Both repositories are private. Each link below is a design doc: the problem, the
 
 ### `003` / PUBLIC REPOSITORIES
 
+- [`security-platform-benchmark`](https://github.com/YagoOliveira59/security-platform-benchmark) [![score](https://github.com/YagoOliveira59/security-platform-benchmark/actions/workflows/score.yml/badge.svg)](https://github.com/YagoOliveira59/security-platform-benchmark/actions/workflows/score.yml): blind labels, engine output and a dependency-free scorer behind the security platform's numbers. CI recomputes them and checks every cited file:line at the pinned commits.
 - [`rest-boilerplate`](https://github.com/YagoOliveira59/rest-boilerplate) [![CI](https://github.com/YagoOliveira59/rest-boilerplate/actions/workflows/ci.yml/badge.svg)](https://github.com/YagoOliveira59/rest-boilerplate/actions/workflows/ci.yml): REST API template with Clean Architecture, Express 5, Prisma and OpenTelemetry.
 - [`graphql-boilerplate`](https://github.com/YagoOliveira59/graphql-boilerplate) [![CI](https://github.com/YagoOliveira59/graphql-boilerplate/actions/workflows/ci.yml/badge.svg)](https://github.com/YagoOliveira59/graphql-boilerplate/actions/workflows/ci.yml): GraphQL API template with Apollo Server 5, MongoDB and Firebase Auth.
 - [`yagooliveira59.github.io`](https://github.com/YagoOliveira59/YagoOliveira59.github.io): source of the case-study site.
