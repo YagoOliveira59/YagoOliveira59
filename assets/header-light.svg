@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="960" height="156" role="img" aria-label="Yago Oliveira, Tech Lead and Senior Software Engineer">
+  <rect width="960" height="156" fill="#F3F2EC"/>
+  <rect x="8" y="8" width="944" height="140" fill="none" stroke="#B3B3AF"/>
+  <path d="M16 24h14M23 17v14M930 24h14M937 17v14M16 132h14M23 125v14M930 132h14M937 125v14" stroke="#282828"/>
+  <text x="40" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6B6B68" letter-spacing="1">[YO-01 · PROFILE SHEET]</text>
+  <text x="920" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6B6B68" letter-spacing="1">[DISTRIBUTED SYSTEMS · APPSEC · APPLIED AI]</text>
+  <line x1="28" y1="40" x2="932" y2="40" stroke="#D3D2CC"/>
+  <rect x="40" y="58" width="52" height="52" fill="none" stroke="#282828" stroke-width="1.2"/>
+  <text x="66" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#282828">YO</text>
+  <text x="112" y="82" font-family="'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#282828" letter-spacing="-0.5">YAGO OLIVEIRA</text>
+  <text x="112" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#414140" letter-spacing="0.4">TECH LEAD &amp; SENIOR SOFTWARE ENGINEER · NODE.JS · TYPESCRIPT · .NET · AWS · GCP</text>
+  <rect x="766" y="78" width="8" height="8" fill="#FA3600"/>
+  <text x="782" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#C42B00">OPEN TO REMOTE · UTC−3</text>
+  <line x1="28" y1="122" x2="932" y2="122" stroke="#D3D2CC"/>
+  <text x="40" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6B6B68">PRODUCTION CODE IS PRIVATE · CASE STUDIES AND LIVE WALKTHROUGHS ON REQUEST</text>
+  <text x="920" y="139" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6B6B68">RIBEIRÃO PRETO, BR</text>
+</svg>
